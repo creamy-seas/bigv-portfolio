@@ -55,5 +55,5 @@
       (str "@" (:instagram cfg/config))]]
     [:dl.grid.grid-cols-2.gap-y-2
      (overview-table)
-     [:a.my-hover-link.underline {:href (url/put-on-base "/mum")}
+     [:a.my-hover-link.underline {:href (url/put-on-base "/mum/")}
       "Schedule"]]]])
